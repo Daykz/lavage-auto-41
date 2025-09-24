@@ -51,7 +51,8 @@ export class MemStorage implements IStorage {
     const id = randomUUID();
     const now = new Date();
     const booking: Booking = { 
-      ...insertBooking, 
+      ...insertBooking,
+      comment: insertBooking.comment || "",
       id, 
       createdAt: now,
       updatedAt: now

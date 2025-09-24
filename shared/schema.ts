@@ -22,7 +22,7 @@ export const bookings = pgTable("bookings", {
   services: text("services").array().notNull(),
   date: text("date").notNull(),
   timeSlot: text("time_slot").notNull(),
-  comment: text("comment"),
+  comment: text("comment").default(""),
   status: text("status").notNull().default('nouvelle'),
   total: integer("total").notNull(),
   createdAt: timestamp("created_at").defaultNow().notNull(),
