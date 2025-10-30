@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aperçu des Fonts - S.O.S Car Clean</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fira+Code:wght@300..700&family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Oxanium:wght@200..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&family=Space+Grotesk:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px 20px;
+            font-family: system-ui, sans-serif;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: white;
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .font-card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .font-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+        }
+
+        .font-name {
+            color: #667eea;
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .sample-text {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .sample-small {
+            font-size: 1rem;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .weights {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .weight-sample {
+            color: #555;
+        }
+
+        .recommended {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .recommended .font-name {
+            color: white;
+            border-bottom-color: rgba(255,255,255,0.3);
+        }
+
+        .recommended .sample-text,
+        .recommended .sample-small,
+        .recommended .weight-sample {
+            color: white;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #fbbf24;
+            color: #78350f;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚗 Aperçu des Fonts Disponibles</h1>
+
+        <!-- Poppins (Recommandée) -->
+        <div class="font-card recommended">
+            <div class="font-name">
+                Poppins
+                <span class="badge">RECOMMANDÉE</span>
+            </div>
+            <div class="sample-text" style="font-family: 'Poppins', sans-serif;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'Poppins', sans-serif;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+            <div class="weights">
+                <span class="weight-sample" style="font-family: 'Poppins', sans-serif; font-weight: 300;">Light 300</span>
+                <span class="weight-sample" style="font-family: 'Poppins', sans-serif; font-weight: 400;">Regular 400</span>
+                <span class="weight-sample" style="font-family: 'Poppins', sans-serif; font-weight: 600;">SemiBold 600</span>
+                <span class="weight-sample" style="font-family: 'Poppins', sans-serif; font-weight: 700;">Bold 700</span>
+                <span class="weight-sample" style="font-family: 'Poppins', sans-serif; font-weight: 800;">ExtraBold 800</span>
+            </div>
+        </div>
+
+        <!-- Inter -->
+        <div class="font-card">
+            <div class="font-name">Inter (Actuelle)</div>
+            <div class="sample-text" style="font-family: 'Inter', sans-serif;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'Inter', sans-serif;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+            <div class="weights">
+                <span class="weight-sample" style="font-family: 'Inter', sans-serif; font-weight: 300;">Light 300</span>
+                <span class="weight-sample" style="font-family: 'Inter', sans-serif; font-weight: 400;">Regular 400</span>
+                <span class="weight-sample" style="font-family: 'Inter', sans-serif; font-weight: 600;">SemiBold 600</span>
+                <span class="weight-sample" style="font-family: 'Inter', sans-serif; font-weight: 700;">Bold 700</span>
+                <span class="weight-sample" style="font-family: 'Inter', sans-serif; font-weight: 800;">ExtraBold 800</span>
+            </div>
+        </div>
+
+        <!-- Montserrat -->
+        <div class="font-card">
+            <div class="font-name">Montserrat</div>
+            <div class="sample-text" style="font-family: 'Montserrat', sans-serif;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'Montserrat', sans-serif;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+            <div class="weights">
+                <span class="weight-sample" style="font-family: 'Montserrat', sans-serif; font-weight: 300;">Light 300</span>
+                <span class="weight-sample" style="font-family: 'Montserrat', sans-serif; font-weight: 400;">Regular 400</span>
+                <span class="weight-sample" style="font-family: 'Montserrat', sans-serif; font-weight: 600;">SemiBold 600</span>
+                <span class="weight-sample" style="font-family: 'Montserrat', sans-serif; font-weight: 700;">Bold 700</span>
+                <span class="weight-sample" style="font-family: 'Montserrat', sans-serif; font-weight: 800;">ExtraBold 800</span>
+            </div>
+        </div>
+
+        <!-- Outfit -->
+        <div class="font-card">
+            <div class="font-name">Outfit</div>
+            <div class="sample-text" style="font-family: 'Outfit', sans-serif;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'Outfit', sans-serif;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+            <div class="weights">
+                <span class="weight-sample" style="font-family: 'Outfit', sans-serif; font-weight: 300;">Light 300</span>
+                <span class="weight-sample" style="font-family: 'Outfit', sans-serif; font-weight: 400;">Regular 400</span>
+                <span class="weight-sample" style="font-family: 'Outfit', sans-serif; font-weight: 600;">SemiBold 600</span>
+                <span class="weight-sample" style="font-family: 'Outfit', sans-serif; font-weight: 700;">Bold 700</span>
+                <span class="weight-sample" style="font-family: 'Outfit', sans-serif; font-weight: 800;">ExtraBold 800</span>
+            </div>
+        </div>
+
+        <!-- Plus Jakarta Sans -->
+        <div class="font-card">
+            <div class="font-name">Plus Jakarta Sans</div>
+            <div class="sample-text" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+            <div class="weights">
+                <span class="weight-sample" style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 300;">Light 300</span>
+                <span class="weight-sample" style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 400;">Regular 400</span>
+                <span class="weight-sample" style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600;">SemiBold 600</span>
+                <span class="weight-sample" style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700;">Bold 700</span>
+                <span class="weight-sample" style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800;">ExtraBold 800</span>
+            </div>
+        </div>
+
+        <!-- Space Grotesk -->
+        <div class="font-card">
+            <div class="font-name">Space Grotesk</div>
+            <div class="sample-text" style="font-family: 'Space Grotesk', sans-serif;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'Space Grotesk', sans-serif;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+            <div class="weights">
+                <span class="weight-sample" style="font-family: 'Space Grotesk', sans-serif; font-weight: 300;">Light 300</span>
+                <span class="weight-sample" style="font-family: 'Space Grotesk', sans-serif; font-weight: 400;">Regular 400</span>
+                <span class="weight-sample" style="font-family: 'Space Grotesk', sans-serif; font-weight: 600;">SemiBold 600</span>
+                <span class="weight-sample" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700;">Bold 700</span>
+            </div>
+        </div>
+
+        <!-- DM Sans -->
+        <div class="font-card">
+            <div class="font-name">DM Sans</div>
+            <div class="sample-text" style="font-family: 'DM Sans', sans-serif;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'DM Sans', sans-serif;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+            <div class="weights">
+                <span class="weight-sample" style="font-family: 'DM Sans', sans-serif; font-weight: 300;">Light 300</span>
+                <span class="weight-sample" style="font-family: 'DM Sans', sans-serif; font-weight: 400;">Regular 400</span>
+                <span class="weight-sample" style="font-family: 'DM Sans', sans-serif; font-weight: 600;">SemiBold 600</span>
+                <span class="weight-sample" style="font-family: 'DM Sans', sans-serif; font-weight: 700;">Bold 700</span>
+                <span class="weight-sample" style="font-family: 'DM Sans', sans-serif; font-weight: 800;">ExtraBold 800</span>
+            </div>
+        </div>
+
+        <!-- Open Sans -->
+        <div class="font-card">
+            <div class="font-name">Open Sans</div>
+            <div class="sample-text" style="font-family: 'Open Sans', sans-serif;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'Open Sans', sans-serif;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+            <div class="weights">
+                <span class="weight-sample" style="font-family: 'Open Sans', sans-serif; font-weight: 300;">Light 300</span>
+                <span class="weight-sample" style="font-family: 'Open Sans', sans-serif; font-weight: 400;">Regular 400</span>
+                <span class="weight-sample" style="font-family: 'Open Sans', sans-serif; font-weight: 600;">SemiBold 600</span>
+                <span class="weight-sample" style="font-family: 'Open Sans', sans-serif; font-weight: 700;">Bold 700</span>
+                <span class="weight-sample" style="font-family: 'Open Sans', sans-serif; font-weight: 800;">ExtraBold 800</span>
+            </div>
+        </div>
+
+        <!-- Roboto -->
+        <div class="font-card">
+            <div class="font-name">Roboto</div>
+            <div class="sample-text" style="font-family: 'Roboto', sans-serif;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'Roboto', sans-serif;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+            <div class="weights">
+                <span class="weight-sample" style="font-family: 'Roboto', sans-serif; font-weight: 300;">Light 300</span>
+                <span class="weight-sample" style="font-family: 'Roboto', sans-serif; font-weight: 400;">Regular 400</span>
+                <span class="weight-sample" style="font-family: 'Roboto', sans-serif; font-weight: 500;">Medium 500</span>
+                <span class="weight-sample" style="font-family: 'Roboto', sans-serif; font-weight: 700;">Bold 700</span>
+                <span class="weight-sample" style="font-family: 'Roboto', sans-serif; font-weight: 900;">Black 900</span>
+            </div>
+        </div>
+
+        <!-- IBM Plex Sans -->
+        <div class="font-card">
+            <div class="font-name">IBM Plex Sans</div>
+            <div class="sample-text" style="font-family: 'IBM Plex Sans', sans-serif;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'IBM Plex Sans', sans-serif;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+            <div class="weights">
+                <span class="weight-sample" style="font-family: 'IBM Plex Sans', sans-serif; font-weight: 300;">Light 300</span>
+                <span class="weight-sample" style="font-family: 'IBM Plex Sans', sans-serif; font-weight: 400;">Regular 400</span>
+                <span class="weight-sample" style="font-family: 'IBM Plex Sans', sans-serif; font-weight: 600;">SemiBold 600</span>
+                <span class="weight-sample" style="font-family: 'IBM Plex Sans', sans-serif; font-weight: 700;">Bold 700</span>
+            </div>
+        </div>
+
+        <!-- Geist -->
+        <div class="font-card">
+            <div class="font-name">Geist</div>
+            <div class="sample-text" style="font-family: 'Geist', sans-serif;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'Geist', sans-serif;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+            <div class="weights">
+                <span class="weight-sample" style="font-family: 'Geist', sans-serif; font-weight: 300;">Light 300</span>
+                <span class="weight-sample" style="font-family: 'Geist', sans-serif; font-weight: 400;">Regular 400</span>
+                <span class="weight-sample" style="font-family: 'Geist', sans-serif; font-weight: 600;">SemiBold 600</span>
+                <span class="weight-sample" style="font-family: 'Geist', sans-serif; font-weight: 700;">Bold 700</span>
+                <span class="weight-sample" style="font-family: 'Geist', sans-serif; font-weight: 900;">Black 900</span>
+            </div>
+        </div>
+
+        <!-- Oxanium -->
+        <div class="font-card">
+            <div class="font-name">Oxanium (Futuriste)</div>
+            <div class="sample-text" style="font-family: 'Oxanium', sans-serif;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'Oxanium', sans-serif;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+            <div class="weights">
+                <span class="weight-sample" style="font-family: 'Oxanium', sans-serif; font-weight: 300;">Light 300</span>
+                <span class="weight-sample" style="font-family: 'Oxanium', sans-serif; font-weight: 400;">Regular 400</span>
+                <span class="weight-sample" style="font-family: 'Oxanium', sans-serif; font-weight: 600;">SemiBold 600</span>
+                <span class="weight-sample" style="font-family: 'Oxanium', sans-serif; font-weight: 700;">Bold 700</span>
+                <span class="weight-sample" style="font-family: 'Oxanium', sans-serif; font-weight: 800;">ExtraBold 800</span>
+            </div>
+        </div>
+
+        <!-- Fonts Serif -->
+        <h1 style="margin-top: 60px;">📚 Fonts Serif (Pour accents)</h1>
+
+        <!-- Playfair Display -->
+        <div class="font-card">
+            <div class="font-name">Playfair Display</div>
+            <div class="sample-text" style="font-family: 'Playfair Display', serif;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'Playfair Display', serif;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+        </div>
+
+        <!-- Libre Baskerville -->
+        <div class="font-card">
+            <div class="font-name">Libre Baskerville</div>
+            <div class="sample-text" style="font-family: 'Libre Baskerville', serif;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'Libre Baskerville', serif;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+        </div>
+
+        <!-- Lora -->
+        <div class="font-card">
+            <div class="font-name">Lora</div>
+            <div class="sample-text" style="font-family: 'Lora', serif;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'Lora', serif;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+        </div>
+
+        <!-- Merriweather -->
+        <div class="font-card">
+            <div class="font-name">Merriweather</div>
+            <div class="sample-text" style="font-family: 'Merriweather', serif;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'Merriweather', serif;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+        </div>
+
+        <!-- Fonts Display -->
+        <h1 style="margin-top: 60px;">✨ Fonts Display (Pour titres)</h1>
+
+        <!-- Architects Daughter -->
+        <div class="font-card">
+            <div class="font-name">Architects Daughter (Manuscrite)</div>
+            <div class="sample-text" style="font-family: 'Architects Daughter', cursive;">
+                S.O.S Car Clean - Lavage automobile à domicile
+            </div>
+            <div class="sample-small" style="font-family: 'Architects Daughter', cursive;">
+                Chez vous, au travail ou sur un parking, S.O.S Car Clean vient à vous.
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

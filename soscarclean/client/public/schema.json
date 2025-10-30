@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "S.O.S Car Clean",
+  "description": "Service professionnel de lavage automobile à domicile dans le Loir-et-Cher",
+  "image": "/logo.png",
+  "@id": "https://soscarclean.fr",
+  "url": "https://soscarclean.fr",
+  "telephone": "+33612345678",
+  "email": "contact@lavageauto41.fr",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Saint-Aignan-sur-Cher",
+    "postalCode": "41110",
+    "addressCountry": "FR",
+    "addressRegion": "Centre-Val de Loire"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 47.2667,
+    "longitude": 1.3833
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Saint-Aignan-sur-Cher"
+    },
+    {
+      "@type": "City",
+      "name": "Blois"
+    },
+    {
+      "@type": "City",
+      "name": "Romorantin-Lanthenay"
+    },
+    {
+      "@type": "City",
+      "name": "Montrichard"
+    },
+    {
+      "@type": "City",
+      "name": "Contres"
+    },
+    {
+      "@type": "City",
+      "name": "Noyers-sur-Cher"
+    }
+  ],
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "opens": "08:00",
+    "closes": "19:00"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services de lavage automobile",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Formule Express",
+          "description": "Lavage rapide intérieur 30 minutes"
+        },
+        "price": "39",
+        "priceCurrency": "EUR"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Formule Intérieur Complète",
+          "description": "Nettoyage intérieur en profondeur"
+        },
+        "price": "89",
+        "priceCurrency": "EUR"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Formule Intérieur/Extérieur Complet",
+          "description": "Intérieur et extérieur complet"
+        },
+        "price": "119",
+        "priceCurrency": "EUR"
+      }
+    ]
+  }
+}
