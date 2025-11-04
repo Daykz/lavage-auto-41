@@ -55,7 +55,7 @@ export const SERVICES: Record<ServiceType, ServiceDetails> = {
       "Nettoyage des vitres intérieures",
       "Rafraîchissement rapide de l'habitacle"
     ],
-    duration: "30-40 min",
+    duration: "1h-1h30",
     pricing: {
       citadine: 30,
       berline: 30,
@@ -78,7 +78,7 @@ export const SERVICES: Record<ServiceType, ServiceDetails> = {
       "Désodorisant longue durée",
       "Nettoyage des portes et accoudoirs"
     ],
-    duration: "1h30-2h",
+    duration: "3h-4h",
     pricing: {
       citadine: 79,
       berline: 89,
@@ -107,7 +107,7 @@ export const SERVICES: Record<ServiceType, ServiceDetails> = {
       "Shampooing extérieur avec gant",
       "Nettoyage finition brillance"
     ],
-    duration: "3h-4h",
+    duration: "4h-6h",
     pricing: {
       citadine: 99,
       berline: 109,
